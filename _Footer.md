@@ -1,4 +1,11 @@
-This wiki page provides a complete guide to using the scripts given in the
-repository. It covers the scripts' purpose, how to use them, the expected
-input and output, installation requirements, and error handling, ensuring users
-have all the information they need to effectively run and maintain the scripts.
+---
+
+© 2024 Office Scripts. All rights reserved.
+
+- [Home](Home)
+- [Installation Guide](Installation-Guide)
+- [Contribution Guide](Contribution-Guide)
+- [Support Page](Support-Page)
+- [GitHub Repository]()
+
+Made with ❤️ by [Aurghyadip Kundu](https://github.com/aurghya-0/office-scripts).
