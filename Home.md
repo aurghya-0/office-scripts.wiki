@@ -1,46 +1,44 @@
-# 🖥️ Office Scripts: Automate Your Boring Tasks! 🚀
+## Home Page: Project Wiki
 
-Welcome to **Office Scripts** – your one-stop solution for automating all those tedious, repetitive tasks that make you go "ugh" 😩. Say goodbye to hours of manual work and hello to efficiency! 🎉
+### Welcome to the Project Wiki
 
-## 🎯 What’s Inside?
+This wiki serves as the central hub for documentation and resources related to the collection of Python scripts developed for automating various tasks such as student attendance management, marks generation, file handling, and more. Whether you're a new contributor or an end-user, this wiki is designed to provide you with all the information you need to understand, use, and extend these scripts.
 
-This repository is packed with a diverse collection of Python scripts designed to take care of the little things, so you can focus on the big picture. Whether you're dealing with files, data, or other routine tasks, we've got a script for you!
+### Overview of Available Scripts
 
-Here are just a few examples of what you can automate:
+1. **Student Exam Eligibility Script**
+   Automates the process of determining students' eligibility for exams based on their attendance records. The script unmerges cells in Excel sheets, applies specific eligibility logic, and outputs a clean, organized Excel sheet.
 
-- **📊 Excel Data Analysis**: Need to crunch numbers? Let the script do the heavy lifting.
-- **📥 Download & Rename from Google Drive**: Get your files and organize them in a snap!
-- **🗂️ Bulk File Renaming**: Got a folder full of untidy filenames? We'll tidy them up in no time.
-- **✨ And much more!**: From data cleaning to task automation, explore the scripts to find the perfect tool for your needs.
+2. **Automated File Download and Renaming Script**
+   Downloads files from Google Drive based on links provided in a CSV file, renames them according to a specified format, and saves them in an organized directory structure.
 
-## 🛠️ How to Use
+3. **Excel Cell Unmerging and Data Filling Script**
+   Processes all Excel files in a directory by unmerging any merged cells and filling in the resulting empty cells with the appropriate data. The processed files are saved in a separate folder for easy access.
 
-1. **Clone this repo**:
+4. **Random Attendance and Marks Generator Script**
+   Generates random attendance records and marks for a specified number of students over a number of days. The attendance data is saved as a CSV file, and the marks are outputted as a list.
 
-   ```bash
-   git clone https://github.com/yourusername/office-scripts.git
-   ```
+### Getting Started
 
-2. **Install dependencies** (if any):
+If you're new to this project, we recommend starting with the following resources:
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+- **[Installation Guide](Installation-Guide.md)**: Learn how to set up your development environment and install the necessary dependencies for running the scripts.
+- **[Contribution Guide](#)**: Guidelines for contributing to this project, including coding standards, testing protocols, and how to submit pull requests.
 
-3. **Run the scripts** and watch the magic happen! ✨
+### How to Use This Wiki
 
-## 🤔 Why Use Office Scripts?
+- **Navigation**: Use the sidebar on the left to navigate between different sections of the wiki. Each section contains detailed information on specific topics.
+- **Search**: If you're looking for something specific, use the search bar at the top to quickly find relevant pages.
+- **Updates**: This wiki is continuously updated with new content and improvements. Check back regularly to stay informed about the latest developments.
 
-Because life’s too short to waste on mind-numbing tasks! Whether you're a busy professional, a student, or just someone who values their time, these scripts will help you reclaim your day. ⏳
+### Getting Help
 
-## 🤝 Contribute
+If you encounter any issues or have questions, please refer to the **[FAQ](#)** or reach out via the **[Support](#)** page. We're here to help you get the most out of these scripts.
 
-Got an idea for a new script? Found a bug? Feel free to open an issue or submit a pull request. Let’s make office life a little more fun together! 🛠️
+### Contributing
 
-## 📜 License
+We welcome contributions from the community! If you have an idea for a new script, want to improve existing code, or wish to enhance the documentation, please visit the **[Contribution Guide](#)** to get started.
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+### License
 
----
-
-### Ready to get started? Let’s automate the boring stuff! 🏃‍♂️💨
+All scripts and documentation provided in this wiki are licensed under the MIT License. You are free to use, modify, and distribute them, provided you adhere to the terms of the license.
