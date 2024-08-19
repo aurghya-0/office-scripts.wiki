@@ -23,7 +23,7 @@ This wiki serves as the central hub for documentation and resources related to t
 If you're new to this project, we recommend starting with the following resources:
 
 - **[Installation Guide](Installation-Guide)**: Learn how to set up your development environment and install the necessary dependencies for running the scripts.
-- **[Contribution Guide](#)**: Guidelines for contributing to this project, including coding standards, testing protocols, and how to submit pull requests.
+- **[Contribution Guide](Contribution-Guide)**: Guidelines for contributing to this project, including coding standards, testing protocols, and how to submit pull requests.
 
 ### How to Use This Wiki
 
@@ -33,11 +33,11 @@ If you're new to this project, we recommend starting with the following resource
 
 ### Getting Help
 
-If you encounter any issues or have questions, please refer to the **[FAQ](#)** or reach out via the **[Support](#)** page. We're here to help you get the most out of these scripts.
+If you encounter any issues or have questions, please refer to the **[FAQ](FAQ)** or reach out via the **[Support](Support)** page. We're here to help you get the most out of these scripts.
 
 ### Contributing
 
-We welcome contributions from the community! If you have an idea for a new script, want to improve existing code, or wish to enhance the documentation, please visit the **[Contribution Guide](#)** to get started.
+We welcome contributions from the community! If you have an idea for a new script, want to improve existing code, or wish to enhance the documentation, please visit the **[Contribution Guide](Contribution-Guide)** to get started.
 
 ### License
 
