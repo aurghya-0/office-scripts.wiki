@@ -22,7 +22,7 @@ This wiki serves as the central hub for documentation and resources related to t
 
 If you're new to this project, we recommend starting with the following resources:
 
-- **[Installation Guide](Installation-Guide.md)**: Learn how to set up your development environment and install the necessary dependencies for running the scripts.
+- **[Installation Guide](Installation-Guide)**: Learn how to set up your development environment and install the necessary dependencies for running the scripts.
 - **[Contribution Guide](#)**: Guidelines for contributing to this project, including coding standards, testing protocols, and how to submit pull requests.
 
 ### How to Use This Wiki
