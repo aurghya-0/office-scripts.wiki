@@ -12,13 +12,13 @@
 
 ## User Documentation
 
-- [Script 1: Student Exam Eligibility](Script-1-Student-Exam-Eligibility)
+- [Script 1: Student Exam Eligibility](Eligibility-Check)
   Guide for the Student Exam Eligibility script.
-- [Script 2: Download and Rename Files](Script-2-Download-and-Rename-Files)
+- [Script 2: Download and Rename Files](Download-and-Rename)
   Guide for the script that downloads and renames files from Google Drive.
-- [Script 3: Unmerge Cells in Excel](Script-3-Unmerge-Cells-in-Excel)
+- [Script 3: Unmerge Cells in Excel](Unmerge-Sheet)
   Instructions for the script that unmerges cells in Excel files.
-- [Script 4: Generate Random Attendance and Marks](Script-4-Generate-Random-Attendance-and-Marks)
+- [Script 4: Generate Random Attendance and Marks](Random-Generator)
   Details on generating random attendance and marks.
 
 ## Contribution
@@ -28,7 +28,7 @@
 
 ## Support
 
-- [Support Page](Support-Page)
+- [Support Page](Support)
   Where to get help and report issues.
 
 ## Frequently Asked Questions
@@ -38,7 +38,7 @@
 
 ## Additional Resources
 
-- [Contact Maintainers](#)
+- [Contact Maintainers](https://github.com/aurghya-0)
   Get in touch with the maintainers.
-- [GitHub Repository](https://github.com/your-repo-link)
+- [GitHub Repository](https://github.com/aurghya-0/office-scripts)
   View the code on GitHub.

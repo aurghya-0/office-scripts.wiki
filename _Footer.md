@@ -1,5 +1,3 @@
----
-
 © 2024 Office Scripts. All rights reserved.
 
 - [Home](Home)
